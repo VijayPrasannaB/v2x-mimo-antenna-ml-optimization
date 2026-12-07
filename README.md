@@ -20,16 +20,15 @@ The main objective is to use Machine Learning models to predict antenna performa
 ## 3. Project Structure
 
 ```text
-B29 Siva kumar S and Vijay Prasanna B/
-│
-├── B29 Chamber Results/
+
+├── Chamber Results/
 │   ├── 2D Pattern_E Pattern.csv
 │   ├── 2D Pattern_H Pattern.csv
 │   ├── Antenna Gain.csv
 │   ├── RL.csv
 │   └── SWR.csv
 │
-├── B29 ML Model/
+├── ML Model/
 │   ├── code figures/
 │   │   └── ML performance graphs
 │   │
@@ -39,10 +38,10 @@ B29 Siva kumar S and Vijay Prasanna B/
 │   ├── reports/
 │   │   └── Model performance reports
 │   │
-│   └── B29 Python code.ipynb
+│   └── Python code.ipynb
 │
-├── B29 Results/
-│   └── B29 RESULTS IN IMAGE.pptx
+├── Results/
+│   └── RESULTS IN IMAGE.pptx
 │
 ├── .gitignore
 └── README.md

@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+
+# Credentials
+.env
+.env.*
+
+# Temporary files
+*.tmp
+*.log
+
+# Large Random Forest model
+/ML Model/models/random_forest_model.pkl

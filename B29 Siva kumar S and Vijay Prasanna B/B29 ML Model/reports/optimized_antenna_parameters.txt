@@ -1,0 +1,34 @@
+==============================================================
+  MIMO V2X ANTENNA — ML-OPTIMIZED PARAMETERS
+  Evaluation Frequency : 5.875 GHz
+==============================================================
+
+USER TARGET RANGES:
+  dB(PeakGain)           : [3.0 , 4.0]
+  dB(S(1,1))             : [-15.0 , -25.0]
+  dB(S(1,2))             : [-20.0 , -22.0]
+  ECC                    : [-inf , 0.001]
+  DG                     : [9.99 , +inf]
+  dB10(TARC)             : [-inf , -10.0]
+
+--------------------------------------------------------------
+  RESULT — Differential Evolution (Continuous Optimizer)
+--------------------------------------------------------------
+  B   = 16.0000 mm
+  L   = 16.3000 mm
+  R1  = 6.1897 mm
+  R2  = 5.0000 mm
+  Penalty Score = 0.592021  (0 = perfect)
+
+  Predicted Performance:
+  [FAIL]  dB(PeakGain)           : 4.0106
+  [PASS]  ECC                    : -0.0021
+  [PASS]  DG                     : 10.0000
+  [FAIL]  dB10(TARC)             : -9.6634
+  [FAIL]  dB(S(1,1))             : -19.7622
+  [FAIL]  dB(S(1,2))             : -21.2813
+
+==============================================================
+  ► Paste these B, L, R1, R2 values into HFSS and run a
+    full-wave simulation to validate against ML predictions.
+==============================================================
